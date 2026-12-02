@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T10:33+05:30",
+ "generated": "2026-12-02T09:46+05:30",
  "from": "2026-04",
  "source": "Saved twice-daily portal readings (e-Prohibition, LEMS, e-Sarkar). A month without readings is marked noData – no figure is estimated.",
  "districts": {
@@ -115,7 +115,49 @@
      "peakTappal": 2
     },
     "healthPermitMonth": {
-     "registered": 76
+     "registered": 81
+    }
+   },
+   "2026-12": {
+    "readings": 1,
+    "firstAt": "2026-12-02T09:46:30+05:30",
+    "lastAt": "2026-12-02T09:46:30+05:30",
+    "eprohibition": {
+     "start": {
+      "newApplications": 108,
+      "pending": 56,
+      "approved": 44,
+      "rejected": 8
+     },
+     "end": {
+      "newApplications": 108,
+      "pending": 56,
+      "approved": 44,
+      "rejected": 8
+     }
+    },
+    "lems": {
+     "end": {
+      "ipNew": 0,
+      "ipExtend": 0,
+      "ipAwaiting": 1,
+      "healthRegistered": 175
+     },
+     "avgIpAwaiting": 1.0,
+     "peakIpAwaiting": 1,
+     "avgIpNew": 0.0,
+     "healthRecorded": true
+    },
+    "esarkar": {
+     "end": {
+      "files": 7,
+      "eTappal": 2,
+      "rti": 0
+     },
+     "avgFiles": 7.0,
+     "peakFiles": 7,
+     "avgTappal": 2.0,
+     "peakTappal": 2
     }
    }
   },
@@ -230,6 +272,48 @@
     "healthPermitMonth": {
      "registered": 6
     }
+   },
+   "2026-12": {
+    "readings": 1,
+    "firstAt": "2026-12-02T09:46:30+05:30",
+    "lastAt": "2026-12-02T09:46:30+05:30",
+    "eprohibition": {
+     "start": {
+      "newApplications": 44,
+      "pending": 20,
+      "approved": 14,
+      "rejected": 10
+     },
+     "end": {
+      "newApplications": 44,
+      "pending": 20,
+      "approved": 14,
+      "rejected": 10
+     }
+    },
+    "lems": {
+     "end": {
+      "ipNew": 0,
+      "ipExtend": 0,
+      "ipAwaiting": 0,
+      "healthRegistered": 34
+     },
+     "avgIpAwaiting": 0.0,
+     "peakIpAwaiting": 0,
+     "avgIpNew": 0.0,
+     "healthRecorded": true
+    },
+    "esarkar": {
+     "end": {
+      "files": 4,
+      "eTappal": 4,
+      "rti": 0
+     },
+     "avgFiles": 4.0,
+     "peakFiles": 4,
+     "avgTappal": 4.0,
+     "peakTappal": 4
+    }
    }
   }
  },
@@ -239,29 +323,29 @@
   "districts": {
    "surat": {
     "from": "2026-10-24",
-    "to": "2026-11-24",
-    "spanDays": 31,
-    "readingDays": 24,
-    "gapDays": 8,
+    "to": "2026-12-02",
+    "spanDays": 39,
+    "readingDays": 25,
+    "gapDays": 15,
     "runningTotal": {
      "epNew": -3,
      "epPending": -2,
-     "epOfficerTotal": 12,
+     "epOfficerTotal": 17,
      "lemsIpAwaiting": 6,
-     "esFiles": 0,
-     "esTappal": 0,
+     "esFiles": -7,
+     "esTappal": -2,
      "esRti": 0,
-     "esPendingTotal": 0
+     "esPendingTotal": -9
     },
     "avgDailyReduction": {
-     "epNew": -0.1,
-     "epPending": -0.06,
-     "epOfficerTotal": 0.39,
-     "lemsIpAwaiting": 0.19,
-     "esFiles": 0.0,
-     "esTappal": 0.0,
+     "epNew": -0.08,
+     "epPending": -0.05,
+     "epOfficerTotal": 0.44,
+     "lemsIpAwaiting": 0.15,
+     "esFiles": -0.18,
+     "esTappal": -0.05,
      "esRti": 0.0,
-     "esPendingTotal": 0.0
+     "esPendingTotal": -0.23
     },
     "keys": [
      {
@@ -2109,34 +2193,131 @@
        "esRti": 0,
        "esPendingTotal": 0
       }
+     },
+     {
+      "date": "2026-11-25",
+      "gap": true
+     },
+     {
+      "date": "2026-11-26",
+      "gap": true
+     },
+     {
+      "date": "2026-11-27",
+      "gap": true
+     },
+     {
+      "date": "2026-11-28",
+      "gap": true
+     },
+     {
+      "date": "2026-11-29",
+      "gap": true
+     },
+     {
+      "date": "2026-11-30",
+      "gap": true
+     },
+     {
+      "date": "2026-12-01",
+      "gap": true
+     },
+     {
+      "date": "2026-12-02",
+      "gap": false,
+      "asOf": "2026-12-02T09:46:30+05:30",
+      "values": {
+       "epNew": 108,
+       "epPending": 56,
+       "epOfficerTotal": 11,
+       "lemsIpAwaiting": 1,
+       "esFiles": 7,
+       "esTappal": 2,
+       "esRti": 0,
+       "esPendingTotal": 9
+      },
+      "reduction": {
+       "epNew": 0,
+       "epPending": 0,
+       "epOfficerTotal": 5,
+       "lemsIpAwaiting": 0,
+       "esFiles": -7,
+       "esTappal": -2,
+       "esRti": 0,
+       "esPendingTotal": -9
+      },
+      "officers": [
+       {
+        "pendingWith": "Inspector Prohibition (Alkaben P Hirapara)",
+        "prev": 3,
+        "value": 3,
+        "reduction": 0
+       },
+       {
+        "pendingWith": "Office Superintendent (Dipesh H Patel)",
+        "prev": 2,
+        "value": 2,
+        "reduction": 0
+       },
+       {
+        "pendingWith": "Senior Clerk (Sameer P Kapuriya)",
+        "prev": 2,
+        "value": 2,
+        "reduction": 0
+       },
+       {
+        "pendingWith": "Sub Inspector (Vishal C Dodiya)",
+        "prev": 3,
+        "value": 1,
+        "reduction": 2
+       },
+       {
+        "pendingWith": "Superintendent of Prohibition and Excise (JIGNESH S TANNA)",
+        "prev": 6,
+        "value": 3,
+        "reduction": 3
+       }
+      ],
+      "prevDate": "2026-11-24",
+      "intervalDays": 8,
+      "running": {
+       "epNew": -3,
+       "epPending": -2,
+       "epOfficerTotal": 17,
+       "lemsIpAwaiting": 6,
+       "esFiles": -7,
+       "esTappal": -2,
+       "esRti": 0,
+       "esPendingTotal": -9
+      }
      }
     ]
    },
    "valsad": {
     "from": "2026-10-24",
-    "to": "2026-11-24",
-    "spanDays": 31,
-    "readingDays": 24,
-    "gapDays": 8,
+    "to": "2026-12-02",
+    "spanDays": 39,
+    "readingDays": 25,
+    "gapDays": 15,
     "runningTotal": {
      "epNew": -1,
      "epPending": -1,
-     "epOfficerTotal": 3,
+     "epOfficerTotal": 24,
      "lemsIpAwaiting": 0,
-     "esFiles": 0,
-     "esTappal": -3,
+     "esFiles": -4,
+     "esTappal": -4,
      "esRti": 0,
-     "esPendingTotal": -3
+     "esPendingTotal": -8
     },
     "avgDailyReduction": {
      "epNew": -0.03,
      "epPending": -0.03,
-     "epOfficerTotal": 0.1,
+     "epOfficerTotal": 0.62,
      "lemsIpAwaiting": 0.0,
-     "esFiles": 0.0,
+     "esFiles": -0.1,
      "esTappal": -0.1,
      "esRti": 0.0,
-     "esPendingTotal": -0.1
+     "esPendingTotal": -0.21
     },
     "keys": [
      {
@@ -4073,6 +4254,115 @@
        "esTappal": -3,
        "esRti": 0,
        "esPendingTotal": -3
+      }
+     },
+     {
+      "date": "2026-11-25",
+      "gap": true
+     },
+     {
+      "date": "2026-11-26",
+      "gap": true
+     },
+     {
+      "date": "2026-11-27",
+      "gap": true
+     },
+     {
+      "date": "2026-11-28",
+      "gap": true
+     },
+     {
+      "date": "2026-11-29",
+      "gap": true
+     },
+     {
+      "date": "2026-11-30",
+      "gap": true
+     },
+     {
+      "date": "2026-12-01",
+      "gap": true
+     },
+     {
+      "date": "2026-12-02",
+      "gap": false,
+      "asOf": "2026-12-02T09:46:30+05:30",
+      "values": {
+       "epNew": 44,
+       "epPending": 20,
+       "epOfficerTotal": 20,
+       "lemsIpAwaiting": 0,
+       "esFiles": 4,
+       "esTappal": 4,
+       "esRti": 0,
+       "esPendingTotal": 8
+      },
+      "reduction": {
+       "epNew": 0,
+       "epPending": 0,
+       "epOfficerTotal": 21,
+       "lemsIpAwaiting": 0,
+       "esFiles": -4,
+       "esTappal": -1,
+       "esRti": 0,
+       "esPendingTotal": -5
+      },
+      "officers": [
+       {
+        "pendingWith": "Inspector Prohibition (AKSHAYKUMAR S PATEL)",
+        "prev": 5,
+        "value": 3,
+        "reduction": 2
+       },
+       {
+        "pendingWith": "Junior Clerk (HITESHBHAI GOVINDBHAI CHAUDHARI)",
+        "prev": 7,
+        "value": null,
+        "reduction": null
+       },
+       {
+        "pendingWith": "Office Superintendent (DIPAK DEVJIBHAI VISANI)",
+        "prev": 7,
+        "value": 11,
+        "reduction": -4
+       },
+       {
+        "pendingWith": "Senior Clerk (Vishal M Minama)",
+        "prev": 6,
+        "value": 1,
+        "reduction": 5
+       },
+       {
+        "pendingWith": "Sub Inspector (NIKULKUMAR L CHAUDHARI)",
+        "prev": 1,
+        "value": 1,
+        "reduction": 0
+       },
+       {
+        "pendingWith": "Sub Inspector (NILESHKUMAR R VASAVE)",
+        "prev": 4,
+        "value": 2,
+        "reduction": 2
+       },
+       {
+        "pendingWith": "Superintendent of Prohibition and Excise (J S Tanna)",
+        "prev": 11,
+        "value": 2,
+        "reduction": 9
+       }
+      ],
+      "prevDate": "2026-11-24",
+      "intervalDays": 8,
+      "running": {
+       "epNew": -1,
+       "epPending": -1,
+       "epOfficerTotal": 24,
+       "lemsIpAwaiting": 0,
+       "esFiles": -4,
+       "esTappal": -4,
+       "esRti": 0,
+       "esPendingTotal": -8
       }
      }
     ]
